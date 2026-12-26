@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebook Download</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffe6f0,#e6ecff 55%,#e6fff5);
+    display:flex;justify-content:center;align-items:flex-start;
+    padding:32px 16px;color:#2b2b3a;
+  }
+  .card{
+    width:100%;max-width:440px;background:#fff;border-radius:28px;
+    padding:32px 24px;text-align:center;
+    box-shadow:0 20px 50px rgba(90,80,160,.18);
+    animation:pop .6s ease both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+  /* 1. Name + Logo */
+  .logo{
+    width:84px;height:84px;border-radius:50%;object-fit:cover;
+    border:4px solid #fff;box-shadow:0 6px 18px rgba(124,92,255,.35);
+  }
+  .owner{margin-top:12px;font-size:22px;font-weight:700;letter-spacing:.3px}
+  .tag{font-size:13px;color:#7a7a90;margin-top:2px}
+
+  /* 2. Ebook image */
+  .cover{
+    margin:26px auto 0;width:210px;border-radius:12px;display:block;
+    box-shadow:0 14px 30px rgba(0,0,0,.25);
+    transform:rotate(-2deg);transition:transform .3s;
+  }
+  .cover:hover{transform:rotate(0) scale(1.04)}
+
+  /* 3. Ebook name */
+  h1{margin-top:26px;font-size:24px;line-height:1.3}
+  .sub{margin-top:6px;font-size:14px;color:#7a7a90}
+
+  /* 4. Download button */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;margin-top:24px;
+    padding:15px 34px;border-radius:50px;text-decoration:none;
+    font-size:17px;font-weight:700;color:#fff;
+    background:linear-gradient(135deg,#7c5cff,#ff5c9d);
+    box-shadow:0 10px 24px rgba(124,92,255,.4);
+    transition:transform .2s,box-shadow .2s;
+  }
+  .btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(124,92,255,.5)}
+  .btn:active{transform:scale(.97)}
+  .note{margin-top:10px;font-size:12px;color:#9a9ab0}
+
+  /* 5. About me */
+  .about{margin-top:34px;padding-top:24px;border-top:1px dashed #d8d8e8}
+  .about h2{font-size:17px;margin-bottom:8px}
+  .about p{font-size:14px;line-height:1.6;color:#555568}
+  .social{margin-top:16px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+  .social a{
+    padding:8px 16px;border-radius:20px;background:#f2efff;color:#5b3fe0;
+    font-size:13px;font-weight:600;text-decoration:none;transition:background .2s;
+  }
+  .social a:hover{background:#e3dcff}
+</style>
+</head>
+<body>
+  <main class="card">
+
+    <!-- 1. LOGO + NAAM -->
+    <!-- Logo badalne ke liye src me apni image ka path likho, jaise: src="logo.png" -->
+    <img class="logo" alt="Logo"
+      src="/image /logo.jpg">
+    <div class="owner">Mr_Newron</div>
+    <div class="tag"></div>
+
+    <!-- 2. EBOOK KI IMAGE -->
+    <!-- Cover badalne ke liye src me apni image ka path likho, jaise: src="cover.jpg" -->
+    <img class="cover" alt="Ebook Cover"
+      src="/image /b1.png">
+
+    <!-- 3. EBOOK KA NAAM -->
+    <h1>Focus on what matters </h1>
+    <p class="sub"></p>
+
+    <!-- 4. DOWNLOAD BUTTON -->
+    <!-- href me apni PDF ka naam/link daalo, jaise: href="my-ebook.pdf" -->
+    <a class="btn" href="https://drive.google.com/uc?export=download&id=1FXIbQym5v5ohP9N83-Vzu92hzLjIz0U-&utm_source=chatgpt.com" download>⬇ Download Ebook</a>
+    <div class="note">• PDF Format • Ek click me download</div>
+
+    <!-- 5. MERE BARE ME -->
+    <section class="about">
+      <h2></h2>
+      <p>
+        <!--apne bare me -->
+      </p>
+      <div class="social">
+        <a href="mr.newron" target="_blank" rel="noopener">Instagram</a>
+       <!-- <a href="https://youtube.com/@yourid" target="_blank" rel="noopener">YouTube</a> 
+        <a href="mrnewronofficial@gmail.com">Email</a>-->
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
